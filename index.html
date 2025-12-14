@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,
+    <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'>
+        <!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+        <path d='M328 0c13.3 0 24 10.7 24 24l0 40 32 0c35.3 0 64 28.7 64 64l0 288c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 128C0 92.7 28.7 64 64 64l32 0 0-40c0-13.3 10.7-24 24-24s24 10.7 24 24l0 40 160 0 0-40c0-13.3 10.7-24 24-24zM64 112c-8.8 0-16 7.2-16 16l0 288c0 8.8 7.2 16 16 16l320 0c8.8 0 16-7.2 16-16l0-288c0-8.8-7.2-16-16-16L64 112zm230.7 65.9c7.8-10.7 22.8-13.1 33.5-5.3 10.7 7.8 13.1 22.8 5.3 33.5L211.4 374.1c-4.1 5.7-10.5 9.3-17.5 9.8-7 .5-13.9-2-18.8-6.9l-55.9-55.9c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l36 36 105.6-145.2z'/>
+    </svg>">
+    <title>To-Do LIST</title>
+</head>
+<body>    
+    <div class="main-background">
+        <div id="top_banner">
+            <div id="clock">
+                00:00:00
+            </div>
+            <h3 class="blind">
+                To-Do LIST
+            </h3>
+            <div id="weather">
+                <span></span>
+                <span></span>
+            </div>        
+        </div>
+        <form id="login-form" class="blind"> 
+            <h1 id="title">To-Do LIST</h1>
+            <div id="login-form__input">
+                <input 
+                    required
+                    maxlength="15"
+                    type="text"
+                    placeholder="이름을 입력해주세요"
+                    id="name"
+                >
+                <input type="submit" id="submit" value="로그인">
+            </div>
+        </form>
+        <div id="checklist">            
+            <div id="today" class="">
+                <div class="mini-title">
+                    <span>하루 목표</span>
+                    <span>( Today )</span>
+                </div>
+                <form id="wokr-form">
+                    <input 
+                        required
+                        maxlength="15"
+                        type="text"
+                        placeholder="할 일 입력"
+                        id="name"
+                    >
+                    <input type="submit" id="submit" value="등록">
+                </form>
+                <ul>
+
+                </ul>
+            </div>
+            <div id="week">
+                <div class="mini-title">
+                    <span>주간 목표</span>
+                    <span>( Week )</span>
+                </div>
+                <form id="wokr-form">
+                    <input 
+                        required
+                        maxlength="15"
+                        type="text"
+                        placeholder="할 일 입력"
+                        id="name"
+                    >
+                    <input type="submit" id="submit" value="등록">
+                </form>                       
+                <ul>
+                    
+                </ul>
+            </div>
+            <div id="music">
+                <div class="mini-title">
+                    <span>오늘의 음악</span>
+                    <span>( MUSIC )</span>
+                </div>
+                <div>
+                    <iframe src="https://www.youtube.com/embed/CfPxlb8-ZQ0?si=si7_PYBqSA6eRcQQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    
+                </div>
+            </div>            
+        </div>
+
+
+        <div class="quotes blind">
+            <div id="quote"></div>
+            <div id="author"></div>
+        </div>
+    </div>
+    <script src="js/config.js"></script>
+    <script src="js/clock.js"></script>
+    <script src="js/weather.js"></script>
+    <script src="js/greeting.js"></script>
+    <script src="js/quotes.js"></script>
+    <script src="js/todo.js"></script>
+</body>
+</html>
